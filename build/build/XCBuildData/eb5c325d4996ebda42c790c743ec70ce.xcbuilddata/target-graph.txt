@@ -1,0 +1,2 @@
+Target dependency graph (1 target)
+Target '20q' in project 'project2' (no dependencies)

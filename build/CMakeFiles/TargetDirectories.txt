@@ -1,0 +1,7 @@
+/Users/parsasedighi/Desktop/cisc187-sp24-fire29/project2-20q/build/CMakeFiles/RUN_TESTS.dir
+/Users/parsasedighi/Desktop/cisc187-sp24-fire29/project2-20q/build/CMakeFiles/ALL_BUILD.dir
+/Users/parsasedighi/Desktop/cisc187-sp24-fire29/project2-20q/build/CMakeFiles/ZERO_CHECK.dir
+/Users/parsasedighi/Desktop/cisc187-sp24-fire29/project2-20q/build/src/CMakeFiles/20q.dir
+/Users/parsasedighi/Desktop/cisc187-sp24-fire29/project2-20q/build/src/CMakeFiles/RUN_TESTS.dir
+/Users/parsasedighi/Desktop/cisc187-sp24-fire29/project2-20q/build/src/CMakeFiles/ALL_BUILD.dir
+/Users/parsasedighi/Desktop/cisc187-sp24-fire29/project2-20q/build/src/CMakeFiles/ZERO_CHECK.dir
